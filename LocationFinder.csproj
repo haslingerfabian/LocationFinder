@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Images\**" />
+    <EmbeddedResource Remove="Images\**" />
+    <None Remove="Images\**" />
+    <Page Remove="Images\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Icon.jpg" />
+    <None Remove="Icon.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BruTile" Version="5.0.6" />
+    <PackageReference Include="BruTile.MbTiles" Version="5.0.6" />
+    <PackageReference Include="Mapsui" Version="4.1.8" />
+    <PackageReference Include="Mapsui.Extensions" Version="4.1.8" />
+    <PackageReference Include="Mapsui.Nts" Version="4.1.8" />
+    <PackageReference Include="Mapsui.Rendering.Skia" Version="4.1.8" />
+    <PackageReference Include="Mapsui.Tiling" Version="4.1.8" />
+    <PackageReference Include="Mapsui.Wpf" Version="4.1.8" />
+    <PackageReference Include="NetTopologySuite" Version="2.5.0" />
+    <PackageReference Include="OsmSharp" Version="6.2.0" />
+    <PackageReference Include="SharpMap" Version="1.2.0" />
+    <PackageReference Include="SharpMap.Layers.BruTile" Version="1.2.0" />
+    <PackageReference Include="ThinkGeo.UI.Wpf" Version="14.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Icon.png" />
+  </ItemGroup>
+
+</Project>
